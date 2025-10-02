@@ -16,6 +16,7 @@ public class AutorDTO {
         this.apellido = p_autor.getApellido();
         this.telefono = p_autor.getTelefono();
     }
+    
 
     
 }
